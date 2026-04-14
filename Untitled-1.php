@@ -1,3 +1,3 @@
 <?php
-echo "Percobaan"
+echo "Test2"
 ?>
